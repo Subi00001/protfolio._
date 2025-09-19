@@ -1,0 +1,107 @@
+ <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Subiksha — Portfolio</title>
+  <meta name="description" content="Portfolio of Subiksha" />
+  <style>
+    :root{--accent:#6C63FF;--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;background:linear-gradient(180deg,#071028 0%,#0f1724 100%);color:#e6eef6;line-height:1.5}
+    .container{max-width:1000px;margin:40px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .avatar{width:72px;height:72px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#4dd0e1);display:flex;align-items:center;justify-content:center;font-weight:700;color:#052;box-shadow:0 6px 18px rgba(108,99,255,.15)}
+    h1{font-size:28px;margin:0}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    nav a{color:var(--muted);text-decoration:none;margin-left:16px}
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:28px}
+    .card{background:rgba(255,255,255,0.02);padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,.6)}
+    .about h2,.projects h2,.skills h2,.contact h2{margin-top:0}
+    .projects .project{padding:12px;border-radius:8px;background:linear-gradient(180deg,rgba(255,255,255,0.01),transparent);margin-bottom:12px}
+    .skill-list{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:8px;color:var(--muted);font-size:14px}
+    .contact .mailto{display:inline-block;margin-top:8px;padding:10px 14px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+    footer{margin-top:28px;color:var(--muted);font-size:14px;text-align:center}
+    @media (max-width:880px){.hero{grid-template-columns:1fr}.avatar{width:56px;height:56px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">S</div>
+        <div>
+          <h1>Subiksha</h1>
+          <p class="lead">Student / Developer • Portfolio</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card about" id="about">
+        <h2>About</h2>
+        <p>Hi — I’m Subiksha. I’m studying in IT and building small web projects and experiments. I enjoy learning full-stack development, data analysis, and building practical tools that solve problems.</p>
+        <p style="color:var(--muted)">Location: India</p>
+        <p style="margin-top:12px"><strong>Email:</strong> <a href="mailto:subisubiksha196@gmail.com" style="color:inherit;text-decoration:underline">subisubiksha196@gmail.com</a></p>
+      </div>
+
+      <aside class="card contact" id="contact" style="height:fit-content">
+        <h2>Contact</h2>
+        <p>If you want to reach out — send an email or use the mail button below.</p>
+        <a class="mailto" href="mailto:subisubiksha196@gmail.com">Email Subiksha</a>
+
+        <h3 style="margin-top:18px">Quick links</h3>
+        <p style="color:var(--muted);font-size:14px;margin:6px 0">Resume: <span style="color:var(--muted)">(add your resume file and link here)</span></p>
+        <p style="margin:6px 0">LinkedIn / GitHub: <span style="color:var(--muted)">Add links</span></p>
+      </aside>
+    </section>
+
+    <section class="card projects" id="projects" style="margin-top:20px">
+      <h2>Projects</h2>
+      <div class="project">
+        <strong>Project One</strong>
+        <p class="muted" style="color:var(--muted);margin:6px 0">A short description of a web app or assignment. Replace with your real project details and link.</p>
+      </div>
+      <div class="project">
+        <strong>Project Two</strong>
+        <p class="muted" style="color:var(--muted);margin:6px 0">Another project — mention technologies used (HTML, CSS, JavaScript, Python, etc.) and add a link to GitHub or live site.</p>
+      </div>
+    </section>
+
+    <section class="card skills" id="skills" style="margin-top:20px">
+      <h2>Skills</h2>
+      <div class="skill-list">
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">Python</span>
+        <span class="skill">Git</span>
+        <span class="skill">Data Analysis</span>
+      </div>
+    </section>
+
+    <footer>
+      <p>Made with ♥ by Subiksha — <a href="mailto:subisubiksha196@gmail.com" style="color:inherit;text-decoration:underline">subisubiksha196@gmail.com</a></p>
+    </footer>
+  </div>
+
+  <script>
+    // Smooth scrolling for nav links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        e.preventDefault();
+        const t=document.querySelector(a.getAttribute('href'));
+        if(t) t.scrollIntoView({behavior:'smooth',block:'start'});
+      });
+    });
+  </script>
+</body>
+</html>
